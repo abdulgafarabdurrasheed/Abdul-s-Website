@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 
 const postModules = import.meta.glob('/blogs/*.jsx', { eager: true });
 
-const posts = Object.values(postModules)
+export const posts = Object.values(postModules)
   .map((module) => ({
     metadata: module.metadata,
     Component: module.default,

@@ -11,7 +11,7 @@ export default function Landing() {
         </h1>
 
         <p className="text-lg md:text-xl text-neutral-300 mb-10 leading-relaxed max-w-2xl">
-          I'm Abdulgafar Abdurrasheed, a Computer Science student at the University of Ibadan and a full-stack developer. I build thoughtful web apps, tools, and interactive experiments.
+          I'm Abdulgafar Abdurrasheed, a Computer Science student at the University of Ibadan, a full-stack software developer, and a Rustacean. I build thoughtful web apps, tools, and interactive experiments.
         </p>
 
         <div className="flex flex-wrap gap-4">

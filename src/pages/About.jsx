@@ -10,8 +10,8 @@ export default function About() {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
         <div className="lg:col-span-2 space-y-5 text-base md:text-lg text-neutral-300 leading-relaxed">
           <p>
-            I'm a Computer Science student at the University of Ibadan, Nigeria.
-            I specialize in Full-Stack Web Development, bridging the gap between
+            I'm a Computer Science student at the University of Ibadan, Nigeria,
+            and a full-stack software developer and Rustacean. I bridge the gap between
             clean user interfaces and robust backend systems.
           </p>
           <p>

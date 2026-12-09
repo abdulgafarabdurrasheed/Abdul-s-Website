@@ -1,3 +1,5 @@
+import pic from "../assets/abdul_d_dev.png"
+
 export default function About() {
   return (
     <div className="w-full space-y-14 text-neutral-200">
@@ -33,7 +35,7 @@ export default function About() {
         <div className="lg:col-span-1">
           <div className="bg-neutral-900/80 border border-neutral-700 p-5">
             <img
-              src="https://avatars.githubusercontent.com/u/144062193?v=4"
+              src={pic}
               alt="Abdulgafar Abdurrasheed"
               className="w-full aspect-square object-cover mb-5 grayscale hover:grayscale-0 transition-all duration-500"
             />

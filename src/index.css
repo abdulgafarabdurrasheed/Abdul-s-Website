@@ -70,7 +70,6 @@ h1, h2, h3, h4, h5, h6 {
   width: min(100%, 480px);
   padding: clamp(28px, 7vw, 56px);
   border: 1px solid rgb(255 255 255 / 13%);
-  background: linear-gradient(145deg, rgb(19 26 22 / 94%), rgb(7 10 9 / 94%));
   box-shadow: 0 28px 100px rgb(0 0 0 / 48%);
   text-align: center;
   animation: startup-arrive 650ms cubic-bezier(.2, .75, .2, 1) both;

@@ -71,19 +71,69 @@ function renderApp() {
 }
 
 function renderLoadingState(message, isError = false) {
-  document.getElementById('root').innerHTML = `
-    <main class="startup-state${isError ? ' startup-state--error' : ''}" role="${isError ? 'alert' : 'status'}">
-      <div class="startup-spinner" aria-hidden="true"></div>
-      <p>${message}</p>
-    </main>
-  `
+  const root = document.getElementById('root')
+  const screen = document.createElement('main')
+  screen.className = `startup-state${isError ? ' startup-state--error' : ''}`
+  screen.setAttribute('aria-live', isError ? 'assertive' : 'polite')
+
+  const glow = document.createElement('div')
+  glow.className = 'startup-glow'
+  glow.setAttribute('aria-hidden', 'true')
+
+  const card = document.createElement('section')
+  card.className = 'startup-card'
+
+  const mark = document.createElement('div')
+  mark.className = 'startup-mark'
+  mark.setAttribute('aria-hidden', 'true')
+  mark.textContent = 'A'
+
+  const eyebrow = document.createElement('p')
+  eyebrow.className = 'startup-eyebrow'
+  eyebrow.textContent = 'Abdulgafar Abdurrasheed · Portfolio'
+
+  const heading = document.createElement('h1')
+  heading.textContent = isError ? 'A few things got lost.' : 'Getting things ready.'
+
+  const detail = document.createElement('p')
+  detail.className = 'startup-message'
+  detail.textContent = message
+
+  card.append(mark, eyebrow, heading, detail)
+
+  if (isError) {
+    const retry = document.createElement('button')
+    retry.className = 'startup-retry'
+    retry.type = 'button'
+    retry.textContent = 'Try again'
+    retry.addEventListener('click', () => window.location.reload())
+    card.append(retry)
+  } else {
+    const progress = document.createElement('div')
+    progress.className = 'startup-progress'
+    progress.setAttribute('role', 'progressbar')
+    progress.setAttribute('aria-label', 'Loading portfolio assets')
+    progress.setAttribute('aria-valuemin', '0')
+    progress.setAttribute('aria-valuemax', '100')
+    const progressTrack = document.createElement('span')
+    progressTrack.setAttribute('aria-hidden', 'true')
+    progress.append(progressTrack)
+
+    const footnote = document.createElement('p')
+    footnote.className = 'startup-footnote'
+    footnote.textContent = 'This usually takes just a moment.'
+    card.append(progress, footnote)
+  }
+
+  screen.append(glow, card)
+  root.replaceChildren(screen)
 }
 
-renderLoadingState('Loading portfolio assets…')
+renderLoadingState('Preparing the visuals and media for the site.')
 
 loadAssets()
   .then(renderApp)
   .catch((error) => {
     console.error(error)
-    renderLoadingState('Some portfolio assets could not be loaded. Please refresh and try again.', true)
+    renderLoadingState('Some portfolio images or videos could not be reached. Check your connection, then retry.', true)
   })

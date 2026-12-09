@@ -90,7 +90,7 @@ function renderLoadingState(message, isError = false) {
 
   const eyebrow = document.createElement('p')
   eyebrow.className = 'startup-eyebrow'
-  eyebrow.textContent = 'Abdulgafar Abdurrasheed · Portfolio'
+  eyebrow.textContent = 'Abdul D. Dev · Personal Portfolio'
 
   const heading = document.createElement('h1')
   heading.textContent = isError ? 'A few things got lost.' : 'Getting things ready.'

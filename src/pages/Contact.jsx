@@ -36,6 +36,17 @@ export default function Contact() {
             </div>
 
             <a
+              href="mailto:abdulthedeveloper@gmail.com"
+              className="group flex items-center gap-4 border border-neutral-800 p-4 transition-colors hover:border-neutral-600"
+            >
+              <span aria-hidden="true" className="fa-regular fa-envelope text-xl"></span>
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-neutral-500">Email</p>
+                <p className="text-sm text-white group-hover:text-neutral-300">abdulthedeveloper@gmail.com</p>
+              </div>
+            </a>
+
+            <a
               href="https://github.com/abdulgafarabdurrasheed"
               target="_blank"
               rel="noreferrer"
@@ -91,7 +102,7 @@ export default function Contact() {
               autoComplete="email"
               required
               className="w-full border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm text-white transition-colors focus:border-neutral-300 focus:outline-none"
-              placeholder="you@example.com"
+              placeholder="Your email address"
             />
           </div>
 

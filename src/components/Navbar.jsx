@@ -13,6 +13,10 @@ function Navbar() {
 
   return (
     <nav className={`navbar chewy-regular ${collapsed ? 'navbar--collapsed' : ''}`}>
+      <Link className="navbar-brand" to="/" aria-label="Abdul D. Dev home">
+        <span className="navbar-brand-mark" aria-hidden="true">D.</span>
+        <span className="navbar-brand-label">Abdul D. Dev</span>
+      </Link>
       <Link to="/" aria-label="Home">
         <img src={HomeIcon} alt="Home" className="nav-icon nav-icon--home" />
         <span className="nav-label">Home</span>

@@ -12,7 +12,7 @@ function escapeXml(value) {
   return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');
 }
 
-const staticPaths = ['/', '/about', '/projects', '/skills', '/contact', '/blog'];
+const staticPaths = ['/', '/about', '/projects', '/skills', '/resume', '/contact', '/blog'];
 const projectPaths = projects.map(({ slug }) => `/projects/${slug}`);
 const blogFiles = (await readdir(blogDir)).filter((file) => file.endsWith('.jsx'));
 const blogPaths = [];

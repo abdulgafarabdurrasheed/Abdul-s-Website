@@ -148,6 +148,13 @@
     object-position: center;
 }
 
+.nav-icon--resume {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
 .nav-icon--home,
 .nav-icon--about {
     width: 28px;

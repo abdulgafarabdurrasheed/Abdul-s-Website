@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { profile } from '../data/portfolio';
 
 export default function Landing() {
   return (
@@ -7,11 +8,11 @@ export default function Landing() {
         <p className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-neutral-400">Personal portfolio</p>
 
         <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-6 leading-tight text-white">
-          Abdul D. Dev
+          {profile.brand}
         </h1>
 
         <p className="text-lg md:text-xl text-neutral-300 mb-10 leading-relaxed max-w-2xl">
-          I'm Abdulgafar Abdurrasheed, a Computer Science student at the University of Ibadan, a full-stack software developer, and a Rustacean. I build thoughtful web apps, tools, and interactive experiments.
+          I'm {profile.name}, {profile.landingRole}. {profile.summary}
         </p>
 
         <div className="flex flex-wrap gap-4">

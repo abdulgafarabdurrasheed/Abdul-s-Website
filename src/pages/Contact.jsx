@@ -1,3 +1,5 @@
+import { profile } from '../data/portfolio';
+
 const WHATSAPP_NUMBER = '2348088879240';
 
 function sendToWhatsApp(event) {
@@ -31,23 +33,23 @@ export default function Contact() {
               <span aria-hidden="true" className="fa-solid fa-location-dot text-xl"></span>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-neutral-500">Location</p>
-                <p className="text-sm text-white">Ibadan, Oyo, Nigeria</p>
+                <p className="text-sm text-white">{profile.location}</p>
               </div>
             </div>
 
             <a
-              href="mailto:abdulthedeveloper@gmail.com"
+              href={`mailto:${profile.email}`}
               className="group flex items-center gap-4 border border-neutral-800 p-4 transition-colors hover:border-neutral-600"
             >
               <span aria-hidden="true" className="fa-regular fa-envelope text-xl"></span>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-neutral-500">Email</p>
-                <p className="text-sm text-white group-hover:text-neutral-300">abdulthedeveloper@gmail.com</p>
+                <p className="text-sm text-white group-hover:text-neutral-300">{profile.email}</p>
               </div>
             </a>
 
             <a
-              href="https://github.com/abdulgafarabdurrasheed"
+              href={profile.github}
               target="_blank"
               rel="noreferrer"
               className="group flex items-center gap-4 border border-neutral-800 p-4 transition-colors hover:border-neutral-600"
@@ -60,7 +62,7 @@ export default function Contact() {
             </a>
 
             <a
-              href="https://devabdulsite.netlify.app/"
+              href={profile.portfolio}
               target="_blank"
               rel="noreferrer"
               className="group flex items-center gap-4 border border-neutral-800 p-4 transition-colors hover:border-neutral-600"

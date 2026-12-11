@@ -9,6 +9,7 @@ import About from './pages/About';
 import Projects from './pages/Projects';
 import Skills from './pages/Skills';
 import Contact from './pages/Contact';
+import Resume from './pages/Resume';
 import Blog, { posts } from './pages/Blog';
 import projects from './data/projects';
 
@@ -62,6 +63,13 @@ function getPageMetadata(pathname) {
     return {
       title: 'Contact Abdul D. Dev | Abdulgafar Abdurrasheed',
       description: 'Contact Abdulgafar Abdurrasheed about software development, collaboration, open source, and projects.',
+    };
+  }
+
+  if (path === '/resume') {
+    return {
+      title: 'Resume | Abdul D. Dev — Abdulgafar Abdurrasheed',
+      description: 'Work experience and education for Abdulgafar Abdurrasheed (Abdul D. Dev), a Computer Science student and software developer in Nigeria.',
     };
   }
 
@@ -125,25 +133,26 @@ function App() {
     <div className="App">
       <VideoBackground currentPage={location.pathname} />
 
-      <div className="fixed inset-0 bg-black/55 z-[1] pointer-events-none" />
+      <div className="site-overlay fixed inset-0 bg-black/55 z-[1] pointer-events-none" />
 
       <Navbar />
 
       <div
-        className="
+        className="portfolio-content
           relative z-10
           ml-[200px] min-h-screen
           p-6 md:p-10
           max-md:ml-0 max-md:pb-20
         "
       >
-        <div className="w-full max-w-6xl mx-auto bg-black/60 backdrop-blur-sm border border-white/10 p-6 md:p-10 min-h-[90vh]">
+        <div className="site-page-panel w-full max-w-6xl mx-auto bg-black/60 backdrop-blur-sm border border-white/10 p-6 md:p-10 min-h-[90vh]">
           <Routes>
             <Route path="/" element={<Landing />} />
             <Route path="/about" element={<About />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/projects/:slug" element={<Projects />} />
             <Route path="/skills" element={<Skills />} />
+            <Route path="/resume" element={<Resume />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/blog" element={<Blog />} />
             <Route

@@ -37,6 +37,10 @@ function Navbar() {
         <img src={SkillsIcon} alt="Skills" className="nav-icon" />
         <span className="nav-label">Skills</span>
       </Link>
+      <Link to="/resume" aria-label="Resume">
+        <i className="fa-regular fa-file-lines nav-icon nav-icon--resume" aria-hidden="true"></i>
+        <span className="nav-label">Resume</span>
+      </Link>
       <Link to="/blog" aria-label="Blog">
         <img src={BlogIcon} alt="Blog" className="nav-icon" />
         <span className="nav-label">Blog</span>
